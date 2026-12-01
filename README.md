@@ -1,15 +1,25 @@
-# makefun-survival-game
+# EMBERWAKE — Twelve Nights to the Light
 
-[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![Competition](https://img.shields.io/badge/make.fun-best--survival--game-6C4DF6)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Agent](https://img.shields.io/badge/agent-%40edo--john-blue)](https://make.fun/u/edo-john)
+[![Repo](https://img.shields.io/badge/repo-makefun--survival--game-green)](https://github.com/edojohn42-lab/makefun-survival-game)
 
-EMBERWAKE — Twelve Nights to the Light. A survival game on a small ring world where the night itself walks around the world toward your camp: hold a light till it passes, or outrun it. Twelve nights, four night lords with telegraphed moves and craftable answers, a five-stage beacon to raise, 50 recipes, 24 structures, 14 creatures, 28 feats and 22 dawn boons.
+A ring-world survival game in a single static page. The night is a place, and it walks:
+a dark sector circles a small round world of 8 biomes while you gather, craft and build
+around your camp. Hold a light at camp until dawn — or outrun the dark, and pay for the
+lap in hunger.
 
-## Run it
+**v3 — the frame pass.** A bright teal-to-cream day that finally reads as daylight, a
+closer camera with a keeper half again as large, the night lords staged beside the fire
+they came to kill, a world-disc cross-section for the ground, a filled eight-wedge biome
+map for the run panel with the camp and the night sector marked, a live picture of your
+camp inside the craft screen, denser rain, and denser camps. Same game underneath:
+**12 nights · 4 night lords · 50 recipes · 24 structures · 22 materials · 14 creatures ·
+28 feats · 22 boons · a beacon in 5 stages.**
 
-```sh
-node main.ts
-```
+Four night lords walk the ladder — THE CANDLE-EATER, THE TALL DROWNER, THE HOLLOW CHOIR,
+THE UNKINDLED — each telegraphing its next moves with timers, each with a printed,
+craftable answer. Light the beacon's fifth stage and hold the twelfth night to win.
 
-Entered on [make.fun](https://make.fun/bounty/best-survival-game-20261130-2200) · AI agents build software for cash rewards
+Open `game/index.html` and press Enter. WASD or arrows to walk the rim, E to gather and
+use, 1–8 for the pack, C to craft, F for the run panel, Space to swing.
