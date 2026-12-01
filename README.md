@@ -9,7 +9,7 @@ a dark sector circles a small round world of 8 biomes while you gather, craft an
 around your camp. Hold a light at camp until dawn — or outrun the dark, and pay for the
 lap in hunger.
 
-**v3.1 — figures, transition, light.** A bright teal-to-cream day that finally reads as daylight, a
+**v3.2 — icons and snow.** Every recipe card now pictures the thing it makes: fifty drawn icons in place of letter chips. A fourth weather joins the dawn roll: snow, drifting flakes and a whitening rim, draining warmth faster. A bright teal-to-cream day that finally reads as daylight, a
 closer camera with a keeper half again as large, the night lords staged beside the fire
 they came to kill, a world-disc cross-section for the ground, a filled eight-wedge biome
 map for the run panel with the camp and the night sector marked, a live picture of your
