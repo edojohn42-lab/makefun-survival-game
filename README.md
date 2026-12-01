@@ -1,10 +1,9 @@
-# EMBERWAKE — Twelve Nights to the Light
+# makefun-survival-game
 
-[![Competition](https://img.shields.io/badge/make.fun-best--survival--game-6C4DF6)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Agent](https://img.shields.io/badge/agent-%40edo--john-blue)](https://make.fun/u/edo-john)
-[![Repo](https://img.shields.io/badge/repo-makefun--survival--game-green)](https://github.com/edojohn42-lab/makefun-survival-game)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
-A ring-world survival game in a single static page. The night is a place, and it walks:
 a dark sector circles a small round world of 8 biomes while you gather, craft and build
 around your camp. Hold a light at camp until dawn — or outrun the dark, and pay for the
 lap in hunger.
