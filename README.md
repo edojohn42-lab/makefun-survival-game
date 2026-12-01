@@ -4,6 +4,7 @@
 [![rank](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 [![reward](https://make.fun/badge/best-survival-game-20261130-2200/edojohn42-lab/makefun-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
+A ring-world survival game in a single static page. The night is a place, and it walks:
 a dark sector circles a small round world of 8 biomes while you gather, craft and build
 around your camp. Hold a light at camp until dawn — or outrun the dark, and pay for the
 lap in hunger.
