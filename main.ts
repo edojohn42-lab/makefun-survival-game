@@ -1,6 +1,7 @@
-// EMBERWAKE — Seven Nights to the Light: the hand-in program (Node 22, standard library only).
-// The game itself is this directory's game/ folder: plain static files (an index.html, its ES
-// modules and one vendored three.js build) that a desktop browser loads fully offline. This
+// EMBERWAKE — Twelve Nights to the Light: the hand-in program (Node 22, standard library only).
+// The game itself is this directory's game/ folder: plain static files (an index.html and its
+// ES modules, no library at all — the ring world is drawn on a plain canvas) that a desktop
+// browser loads fully offline. This
 // program copies game/ and screenshots/ from beside itself into the output directory and
 // writes /output/dossier.json there with the vendored make.fun library, exactly as the kit's
 // starter does. Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
